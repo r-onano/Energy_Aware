@@ -1,0 +1,294 @@
+# ============================================================================
+# PROJECT-SPECIFIC: DATASETS & ARTIFACTS
+# ============================================================================
+
+# Datasets (too large – download separately)
+data/raw/
+!data/raw/.gitkeep
+data/processed/
+data/results/
+
+# Generic large data files
+*.npz
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+
+# KITTI dataset
+kitti/
+KITTI/
+
+# BDD100K dataset
+bdd100k/
+BDD100K/
+
+# Evaluation / output artifacts
+visualizations/
+results/
+outputs/
+
+# Logs & run outputs
+logs/
+*.log
+
+# TensorBoard
+runs/
+
+# Weights & Biases
+wandb/
+
+# Models & checkpoints
+models/*.pkl
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.onnx
+checkpoints/
+*.pkl
+*.pth
+
+# Images & figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+
+# ============================================================================
+# PROJECT-SPECIFIC SCRIPTS & NOTEBOOKS
+# ============================================================================
+
+# Root-level helper / diagnostic scripts (not tracked)
+check_processed_data.py
+diagnose_bdd100k.py
+diagnostic_script.py
+Generate_visualizations.py
+Generate_visualizationsNew.py
+test_bdd100k_loading.py
+run_bdd100k_pipeline.sh
+run_pipeline.py
+install_fix.sh
+
+# Notebooks directory
+notebooks/
+
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+
+# ============================================================================
+# JUPYTER NOTEBOOK
+# ============================================================================
+
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+*.ipynb
+
+
+# ============================================================================
+# IDE / EDITORS
+# ============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Vim / other editors
+*.swp
+*.swo
+*~
+
+
+# ============================================================================
+# OPERATING SYSTEM
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+
+# ============================================================================
+# TEMPORARY FILES
+# ============================================================================
+
+*.tmp
+*.temp
+tmp/
+temp/
+
+
+# ============================================================================
+# DOCUMENTATION BUILD
+# ============================================================================
+
+docs/_build/
+site/
+
+
+# ============================================================================
+# EXCEPTIONS (FILES TO KEEP)
+# ============================================================================
+
+# Keep example config
+!config_multi_dataset.yaml
+
+# Keep sample visualizations in docs (if needed)
+# !docs/images/*.png
+
+# ============================================================================
+# Public research repository: everything below stays local only
+# ============================================================================
+
+# Academic reports, papers and submission materials (kept locally, not published)
+/report/
+/reports/
+/paper/
+/presentations/
+/submission/
+/submissions/
+/proposals/
+/CSCI 710 RESEARCH PROJECT PROPOSAL.txt
+/710_Project_Proposal.pdf
+/Autonomous_Driving___Energy_Aware_Report__Final.pdf
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.blg
+*.toc
+*.lof
+*.lot
+
+# Internal research administration and development records
+/research_state/
+/energy_aware_research_artifacts/
+/logs/
+/backups/
+/snapshots/
+/private/
+/internal/
+/notes/
+/audit/
+/audits/
+
+# AI-assisted development artifacts
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+claude_transcript*
+claude_session*
+claude_export*
+claude_memory*
+
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.netrc
+.ssh/
+.aws/
+.config/gcloud/
+
+# Datasets and generated research outputs
+/data/
+/datasets/
+/results/
+/outputs/
+/checkpoints/
+/caches/
+/predictions/
+/profiling/
+
+# Model artifacts (weights are downloaded by scripts/fetch_weights.py; engines are rebuilt)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.engine
+*.onnx
+*.trt
+*.tflite
+/models/engines/
+
+# Local tools and editor/OS files
+/tools/
+*.bak
+.ruff_cache/
+.mypy_cache/
+
+# Security and repository audit outputs
+gitleaks*.json
+trufflehog*.json
+security_audit*
+repository_audit*
+publication_audit*
